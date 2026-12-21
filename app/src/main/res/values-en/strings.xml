@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">My Library</string>
+
+    <!-- Main Screen -->
+    <string name="filtre_baslik">Filter:</string>
+    <string name="tur_tumu">All</string>
+    <string name="tur_roman">Novel</string>
+    <string name="tur_bilim_kurgu">Sci-Fi</string>
+    <string name="tur_kisisel_gelisim">Self-Help</string>
+    <string name="ozet_bilgisi">%1$d books · %2$d read · %3$d pages read</string>
+    <string name="bos_liste_mesaji">No books found in this category.</string>
+    <string name="btn_kitap_ekle">Add Book</string>
+    <string name="kimlik_satiri">BPR251 Homework 1 | Şevval Tutal | 250053440</string>
+
+    <!-- Detail Screen -->
+    <string name="etiket_yazar">Author: %1$s</string>
+    <string name="etiket_tur">Genre: %1$s</string>
+    <string name="etiket_sayfa">Total Pages: %1$d</string>
+    <string name="ipucu_okunan_sayfa">Pages read</string>
+    <string name="btn_guncelle">Update</string>
+    <string name="etiket_puan">Rating (enabled when finished):</string>
+    <string name="btn_paylas">Share</string>
+    <string name="btn_internette_ara">Search Online</string>
+    <string name="btn_kitabi_sil">Delete Book</string>
+    <string name="kitap_bulunamadi">Book not found.</string>
+    <string name="paylas_metni">I am reading %1$s by %2$s!</string>
+    <string name="paylas_baslik">Share book</string>
+    <string name="uygulama_bulunamadi">No app found for this action.</string>
+    <string name="hata_sayfa_aralik">Enter a number between 0 and %1$d.</string>
+    <string name="mesaj_sifir">How about getting started?</string>
+    <string name="mesaj_baslangic">Going well!</string>
+    <string name="mesaj_yariyi_gecti">You passed halfway!</string>
+    <string name="mesaj_bitti">Congratulations, finished!</string>
+
+    <!-- Add Screen -->
+    <string name="ekle_baslik">Add New Book</string>
+    <string name="ipucu_kitap_adi">Book title</string>
+    <string name="ipucu_yazar">Author name</string>
+    <string name="ipucu_sayfa_sayisi">Page count (1–5000)</string>
+    <string name="etiket_tur_sec">Select genre:</string>
+    <string name="btn_kaydet">Save</string>
+    <string name="hata_bos_alan">This field cannot be empty.</string>
+    <string name="hata_sayfa_ekle">Enter an integer between 1 and 5000.</string>
+</resources>
