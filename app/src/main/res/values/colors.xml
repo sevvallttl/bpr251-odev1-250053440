@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Okuma durum renkleri -->
+    <color name="durum_baslanmadi">#FF757575</color>
+    <color name="durum_yarim">#FFE65100</color>
+    <color name="durum_bitti">#FF2E7D32</color>
+
+    <!-- Satır arka plan renkleri -->
+    <color name="satir_normal">#FFFFFFFF</color>
+    <color name="satir_bitti_arkaplan">#FFE8F5E9</color>
+
+    <!-- Genel arayüz renkleri -->
+    <color name="arka_plan">#FFF5F5F5</color>
+    <color name="vurgu_mavi">#FF1976D2</color>
+    <color name="sil_kirmizi">#FFD32F2F</color>
+    <color name="yildiz_altin">#FFFFB300</color>
+    <color name="yazi_ikincil">#FF616161</color>
+</resources>

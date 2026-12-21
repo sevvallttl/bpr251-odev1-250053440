@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Kitaplığım</string>
+
+    <!-- Türler -->
+    <string name="tur_tumu">Tümü</string>
+    <string name="tur_roman">Roman</string>
+    <string name="tur_bilim_kurgu">Bilim Kurgu</string>
+    <string name="tur_kisisel_gelisim">Kişisel Gelişim</string>
+
+    <!-- Okuma durumları -->
+    <string name="durum_baslanmadi">Henüz başlanmadı</string>
+    <string name="sayfa_durumu">%1$d / %2$d sayfa (%%%3$d)</string>
+    <string name="durum_okundu">✓ Okundu</string>
+    <string name="yildiz">★</string>
+
+    <!-- Liste ekranı -->
+    <string name="ozet_bilgisi">%1$d kitap · %2$d okundu · %3$d sayfa okundu</string>
+    <string name="bos_liste">Bu seçimde kitap yok.</string>
+    <string name="btn_kitap_ekle">Kitap Ekle</string>
+    <string name="kimlik_satiri">BPR251 Ödev 1 | Şevval Tutal | 250053440</string>
+
+    <!-- Detay ekranı -->
+    <string name="kitap_bulunamadi">Kitap bulunamadı.</string>
+    <string name="etiket_yazar">Yazar: %1$s</string>
+    <string name="etiket_tur">Tür: %1$s</string>
+    <string name="etiket_sayfa">Sayfa Sayısı: %1$d</string>
+    <string name="ipucu_okunan_sayfa">Okunan sayfa</string>
+    <string name="btn_guncelle">Güncelle</string>
+    <string name="hata_sayfa_aralik">0 ile %1$d arasında bir tam sayı girin.</string>
+    <string name="etiket_puan">Puanınız (Kitap bitince açılır):</string>
+    <string name="puan_yok">Puan verilmedi</string>
+    <string name="btn_paylas">Paylaş</string>
+    <string name="btn_internette_ara">İnternette Ara</string>
+    <string name="btn_kitabi_sil">Kitabı Sil</string>
+    <string name="paylas_metni">Sana harika bir kitap öneriyorum: %1$s - %2$s</string>
+    <string name="paylas_baslik">Kitabı Paylaş</string>
+    <string name="uygulama_bulunamadi">Uygun uygulama bulunamadı.</string>
+
+    <!-- Durum mesajları (when) -->
+    <string name="mesaj_sifir">Başlamaya ne dersin?</string>
+    <string name="mesaj_baslangic">Güzel gidiyor</string>
+    <string name="mesaj_yariyi_gecti">Yarıyı geçtin</string>
+    <string name="mesaj_bitti">Tebrikler, bitirdin!</string>
+
+    <!-- Ekleme ekranı -->
+    <string name="ekle_baslik">Yeni Kitap Ekle</string>
+    <string name="ipucu_kitap_adi">Kitap adı</string>
+    <string name="ipucu_yazar">Yazar adı</string>
+    <string name="ipucu_sayfa_sayisi">Sayfa sayısı (1-5000)</string>
+    <string name="etiket_tur_sec">Tür seçin:</string>
+    <string name="btn_kaydet">Kaydet</string>
+    <string name="hata_bos_alan">Bu alan boş bırakılamaz.</string>
+    <string name="hata_sayfa_ekle">1 ile 5000 arasında bir tam sayı girin.</string>
+</resources>
